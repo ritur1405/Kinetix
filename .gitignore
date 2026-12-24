@@ -1,0 +1,25 @@
+# Environment variables / API keys
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.ipynb_checkpoints/
+
+# Node / Vite frontend
+node_modules/
+dist/
+.vite/
+
+# Temp uploaded datasets
+backend/temp_dataset_*.csv
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+backend/temp_dataset.csv
